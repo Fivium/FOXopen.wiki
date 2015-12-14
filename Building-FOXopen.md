@@ -1,5 +1,3 @@
-# Building FOX
-
 ## Prerequisites
 
 Before building FOX it is advisable to have Tomcat 8+ installed, or alternatively copies of the servlet API and JSP jars
